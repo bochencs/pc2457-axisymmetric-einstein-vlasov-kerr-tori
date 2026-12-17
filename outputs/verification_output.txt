@@ -1,0 +1,26 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'PC2457.inner_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2457.outer_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2457.phase_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2457.select_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2457.shell_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2457.komar_integrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2457.komar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2457.limiting_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2457.density_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2457.integrated_benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+Passed exact Laurent polynomial identities for the metric inverse and Ricci tensor.
+Passed strip reduction and trace-free constraint checks.
+Passed horizon rotation, trapping and mass checks.
+Worst fraction within the stated error box: 13/115
+Scope: algebraic identities and inequalities only.
+Full 4D connection 64 entries, 32 nonzero. Ricci 16 scalar and Einstein 16 computed.
+Eq (14) PASS, all 4 components, 2 x 4^4 connection terms, free W.
+Eq (2) PASS, R=-8*pi*tr(T). H and G-8*pi*T each leave exactly (15).
+ADM constraints, two KIDs, Komar flux divergences and signs PASS.
+Eq (4), lifts, barriers, log radius PASS. H ~ 16/y, D ~ 3 y^2/4, HD^2 ~ 9 y^3.
+Trapping bounds 25417/1800 -223/1800 K range 391/800 591/800 Jacobian and 96 finite inversions PASS.
+J_H/epsilon -> 4, Schwarzschild flux 1, exact Kerr J=a and Smarr PASS.
+Kerr quadrature max absolute spin error 3.33e-16
+Density factors 9603/10000 1050501/1000000 finite fraction >= 13/115 limit 3/23
+PASS. Symbolic identities, exact bounds and numerical cross-checks only.
